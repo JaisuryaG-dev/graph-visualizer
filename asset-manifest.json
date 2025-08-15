@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/graph-visualizer/static/css/main.e999362f.css",
+    "main.js": "/graph-visualizer/static/js/main.74a9d762.js",
+    "index.html": "/graph-visualizer/index.html",
+    "main.e999362f.css.map": "/graph-visualizer/static/css/main.e999362f.css.map",
+    "main.74a9d762.js.map": "/graph-visualizer/static/js/main.74a9d762.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e999362f.css",
+    "static/js/main.74a9d762.js"
+  ]
+}
