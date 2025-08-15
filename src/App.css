@@ -1,38 +1,78 @@
-.App {
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(120deg, #1e3c72, #2a5298);
+  color: #fff;
+}
+
+.app {
   text-align: center;
+  padding: 20px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.buttons {
+  margin-bottom: 40px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+button {
+  margin: 5px;
+  padding: 10px 18px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #ff9800;
+  color: #fff;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+button:hover:not(:disabled) {
+  background: #e68900;
+}
+
+button:disabled {
+  background: #555;
+  cursor: not-allowed;
+}
+
+.graph-area {
+  position: relative;
+  width: 600px;
+  height: 600px;
+  margin: 0 auto;
+}
+
+.edges {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.node {
+  width: 70px;
+  height: 70px;
+  background: #444;
+  border-radius: 50%;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  font-size: 1.3rem;
+  font-weight: bold;
+  position: absolute;
+  transition: background 0.5s ease, transform 0.3s;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+  z-index: 2;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.node.visited {
+  background: #00e676;
+  color: #000;
+  transform: scale(1.1);
 }
